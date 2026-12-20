@@ -9,16 +9,16 @@
 
 
 
-- 🔭 I’m currently working on **Cargo Vessel Identification and Port Entry Notification System**  
-- 🌱 I’m currently learning **Computer Vision, NLP and GenAI**  
-- 👯 I’m looking to collaborate on **Data Science and AI Projects**  
-- 🤝 I’m looking for help with **Providing Reliable Dataset**  
-- 💬 Ask me about **Data Analytics and Machine Learning**  
-- 📫 How to reach me **illurisaisandeep0115@gmail.com**
+- 🚀 I'm currently working as an **AI Engineer at Eng Kong Container Agencies**, specialising in AI-driven automation and Applied R&D.
+- 🌱 I'm working with **Data Science, Deep Learning, Computer Vision, and other AI/ML Technologies**.
+- 🤝 I'm interested in collaborating on **Data Analytics, AI/ML, Computer Vision and Generative AI projects**.
+- 🔍 I'm focused on developing **AI-driven solutions across multidisciplinary fields**.
+- 💬 Ask me about **Data Science, Machine Learning, and Artificial Intelligence**.
+- 📫 How to reach me: **illurisaisandeep0115@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-  <a href="https://linkedin.com/in/sai sandeep illusi" target="blank">
+  <a href="https://linkedin.com/in/sai sandeep illuri" target="blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sai sandeep illusi" height="30" width="40" />
   </a>
   <a href="https://instagram.com/i._.sandeep" target="blank">
